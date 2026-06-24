@@ -1,0 +1,15 @@
+[
+    {
+        "university": "Politeknik Negeri Semarang",
+		"logo": "images/Logo-Polines-96dpi-200px.png",
+        "major": "Electrical Engineering",
+        "year": "2023 - present",
+        "description": "An electronics engineering program that involves many projects related to sensors, microcontrollers, instruments, PID control, hardware programming, web dashboards, and more."
+    },
+    {
+        "university": "MAN Temanggung",
+		"logo": "images/man-temanggung.webp",
+        "major": "Student",
+        "year": "2020 - 2023"
+    }
+]

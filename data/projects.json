@@ -1,0 +1,28 @@
+[
+    {
+        "title": "Automated Parking Information System Prototype",
+        "year": "2024",
+        "partner": "RE-3A",
+        "role": "Group Member",
+        "description": "Developed a prototype of an automated parking information system to simulate how automated parking works.",
+        "image": "images/parkir-otomatis.jpeg",
+        "link": "https://youtu.be/20Cq8qPUUM8?si=msFomNZkvPCc7LgX"
+    },
+    {
+        "title": "Stair Climbing Robot",
+        "year": "2025",
+        "partner": "RE-3A",
+        "role": "Group Member",
+        "description": "Developed a robotic system capable of climbing stairs by implementing obstacle/stair detection sensors, servo-based lifting mechanisms, and Arduino Uno-based control architecture.",
+        "image": "images/robot-naik-tangga.jpg"
+    },
+    {
+        "title": "Water Level Control Learning Module",
+        "year": "2025",
+        "partner": "RE-3A",
+        "role": "Groub Member",
+        "description": "Designed and developed a water level control learning module for practical laboratory applications using an Arduino-based control system.",
+        "image": "images/water-level.jpeg"
+    }
+   
+]

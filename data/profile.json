@@ -1,0 +1,78 @@
+{
+    "name": "Muhammad Jihar Mumtaz Attaya - Electrical Engineering Student",
+    "description": "Electrical Engineering student majoring in Electronics Engineering Technology, with hands-on project experience in embedded systems—covering sensor design, PID control implementation, and remote monitoring integration. Particularly interested in instrumentation, sensor technology, and industrial automation, with growing focus on communication systems such as SCADA and IoT. Complementary interests include project management and academic writing, reflected in experience preparing structured technical documentation and research reports.",
+    "profileImage": "images/me.jpg",
+    "email": "jihar.43423013@mhs.polines.ac.id",
+    "phone": "+62 877 0512 8712",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/jihar-mumtaz-392b8a418"
+        },
+        {
+            "platform": "GitHub",
+            "url": "https://github.com/jihar43423013-del"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/jhrmz_?igsh=MWRrbWRtbm8xdndoNg=="
+        }
+    ],
+    "cv": {
+			"text": "Download CV",
+			"file": "docs/CV_Muhammad_Jihar_Mumtaz_Attaya.pdf",
+			"icon": "fas fa-file-pdf"
+	},
+    "skills": [
+    {
+        "name": "PID Control Implementation",
+        "icon": "fa-solid fa-sliders",
+        "level": 65
+    },
+    {
+        "name": "Instrumentation",
+        "icon": "fa-solid fa-gauge-high",
+        "level": 55
+    },
+    {
+        "name": "PLC Programming",
+        "icon": "fa-solid fa-gears",
+        "level": 45
+    },
+    {
+        "name": "Internet of Things",
+        "icon": "fa-solid fa-wifi",
+        "level": 60
+    },
+    {
+        "name": "Hardware Design",
+        "icon": "fa-solid fa-microchip",
+        "level": 40
+    },
+    {
+        "name": "Hardware Programming",
+        "icon": "fa-solid fa-code",
+        "level": 35
+    },
+    {
+        "name": "Web Programming",
+        "icon": "fa-brands fa-js",
+        "level": 45
+    },
+    {
+        "name": "Project Management",
+        "icon": "fa-solid fa-list-check",
+        "level": 65
+    },
+    {
+        "name": "Academic Writing",
+        "icon": "fa-solid fa-pen",
+        "level": 50
+    },
+    {
+        "name": "Foreign Languages",
+        "icon": "fa-solid fa-language",
+        "level": 65
+    }
+    ]
+}
